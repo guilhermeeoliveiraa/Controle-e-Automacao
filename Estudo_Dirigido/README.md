@@ -4,5 +4,5 @@ Repositório contendo o estudo dirigido da disciplina de Controle e Automação 
 
 ## Organização
 
-- **digital_twin/**: código em python contendo o gêmeo digital estudado.
+- **digital_twin/**: código em python contendo o gêmeo digital desenvolvido
 - **documento/**: documento PDF contendo o estudo realizado.
